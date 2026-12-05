@@ -34,6 +34,7 @@
     <li><a href="#architecture"> ➤ Architecture</a></li>
     <li><a href="#structure"> ➤ Project Structure</a></li>
     <li><a href="#limitations"> ➤ Known Limitations</a></li>
+    <li><a href="#license"> ➤ License</a></li>
     <li><a href="#credits"> ➤ Credits</a></li>
   </ol>
 </details>
@@ -276,6 +277,13 @@ This README describes the project as it was delivered in 2022, the code has not 
 - The game is **single player against the computer** only (a function for a second human player was started but
   never connected).
 - The debug `print` calls are still there, so the console shows the turns and the grids while playing.
+
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+
+<!-- LICENSE -->
+<h2 id="license"> :page_facing_up: License</h2>
+
+The code is released under the [MIT License](LICENSE). The music and sound effects of the `OST` folder belong to their respective authors and are not covered by this license.
 
 ![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
